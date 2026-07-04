@@ -1,0 +1,10 @@
+rat,band,duplex,freq_low_mhz,freq_high_mhz,arfcn_type,arfcn_low,arfcn_high,typical_use,notes
+NR,n41,TDD,2496,2690,NR_ARFCN,499200,538000,5G_TDD_2p6GHz,Use RRC/log ARFCN as truth
+NR,n77,TDD,3300,4200,NR_ARFCN,620000,680000,5G_TDD_3p5GHz_superset,Included as superset sanity check
+NR,n78,TDD,3300,3800,NR_ARFCN,620000,653333,5G_TDD_3p5GHz,Common China 5G TDD candidate
+NR,n79,TDD,4400,5000,NR_ARFCN,693334,733333,5G_TDD_4p9GHz,Common China 5G TDD candidate
+LTE,B34,TDD,2010,2025,EARFCN,36200,36349,TD_LTE,Possible LTE anchor or legacy layer
+LTE,B38,TDD,2570,2620,EARFCN,37750,38249,TD_LTE,Possible LTE anchor or legacy layer
+LTE,B39,TDD,1880,1920,EARFCN,38250,38649,TD_LTE,China TD-LTE candidate
+LTE,B40,TDD,2300,2400,EARFCN,38650,39649,TD_LTE,China TD-LTE candidate
+LTE,B41,TDD,2496,2690,EARFCN,39650,41589,TD_LTE,China TD-LTE candidate

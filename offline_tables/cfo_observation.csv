@@ -1,0 +1,1 @@
+cfo_obs_key,timestamp,sfn,slot,symbol,source_file,source_message,carrier_key,rs_context_key,beam_key,cell_id,pci,rs_type,rs_id,raw_cfo_hz,frequency_offset_hz,phase_delta_rad,delta_time_s,estimator_type,measurement_bandwidth_prb,rsrp_dbm,sinr_db,temperature_c,rx_chain_id,rx_panel_id,validity,notes

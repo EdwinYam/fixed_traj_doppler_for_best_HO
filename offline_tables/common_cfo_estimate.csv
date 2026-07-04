@@ -1,0 +1,1 @@
+common_cfo_key,timestamp,window_start_time,window_end_time,carrier_key,cell_id,pci,method,anchor_rs_context_key,anchor_beam_key,common_cfo_hz,common_cfo_sigma_hz,samples,oscillator_component_hz,residual_component_hz,filter_state,confidence,notes

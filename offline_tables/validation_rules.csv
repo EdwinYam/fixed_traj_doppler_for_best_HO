@@ -1,0 +1,10 @@
+rule_id,severity,table_name,field_or_join,check_type,rule_description,fail_action
+VAL001,error,carrier_context,f_ref_mhz,not_null,Every Doppler observation must have frequency reference,drop_observation
+VAL002,error,doppler_observation,carrier_key+rs_context_key,valid_join,Observation joins valid carrier and RS context at timestamp,drop_observation
+VAL003,warn,beam_context,raw_beam_index,not_equal_ssb_assumption,Raw vendor beam id must not be assumed equal to SSB index without mapping,flag
+VAL004,error,doppler_observation,norm_doppler_ppm,computed,Residual Hz divided by f_ref_hz times 1e6,recompute
+VAL005,warn,cfo_observation,raw_cfo_hz,common_cfo_separation,Raw CFO must not be treated as pure Doppler,flag
+VAL006,warn,handover_beam_switch,track_jump_hz,threshold,Beam switch jump after bias correction should be below configured threshold,review
+VAL007,error,carrier_context,duplex,TDD_FOR_PROJECT,Project assumes TDD; FDD rows require UL/DL scaling logic,route_to_fdd_pipeline
+VAL008,warn,measurement_observation,age_ms,threshold,Stale beam measurement should be down-weighted,down_weight
+VAL009,warn,rs_resource_context,qcl_type,allowed_values,QCL TypeA/B/C can carry Doppler relation; TypeD is spatial only,review

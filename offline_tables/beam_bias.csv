@@ -1,0 +1,1 @@
+beam_bias_key,cell_id,pci,carrier_key,from_beam_key,to_ref_beam_key,from_rs_context_key,to_ref_rs_context_key,valid_from_time,valid_to_time,bias_ppm,bias_hz_at_ref_freq,samples,overlap_start_time,overlap_end_time,median_abs_dev_ppm,method,confidence,notes

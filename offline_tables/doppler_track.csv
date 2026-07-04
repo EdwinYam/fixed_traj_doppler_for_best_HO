@@ -1,0 +1,1 @@
+track_key,timestamp,cell_id,pci,carrier_key,trajectory_key,ref_freq_mhz,final_norm_ppm,final_doppler_hz,radial_speed_mps,radial_speed_kmph,estimated_speed_mps,estimated_speed_kmph,geometry_cos_theta,selected_anchor_rs_context_key,selected_anchor_beam_key,filter_method,track_state,confidence,notes

@@ -1,0 +1,1 @@
+beam_key,rs_context_key,carrier_key,valid_from_time,valid_to_time,source_file,source_message,raw_beam_index,vendor_beam_group,rx_panel_id,rx_beam_id,tx_beam_id_inferred,beam_direction_label,beam_azimuth_deg,beam_elevation_deg,beam_width_deg,ssb_index,cri,rs_type,tci_state_id,qcl_source_rs,validity,confidence,notes

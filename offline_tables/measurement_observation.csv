@@ -1,0 +1,1 @@
+measurement_key,timestamp,sfn,slot,symbol,source_file,source_message,carrier_key,rs_context_key,beam_key,cell_id,pci,serving_state,rs_type,rs_id,measurement_quantity,rsrp_dbm,sinr_db,csi_rsrp_dbm,ss_rsrp_dbm,csi_sinr_db,ss_sinr_db,rssi_dbm,rsrq_db,phase_stability_score,delay_first_path_us,doppler_spread_hz,age_ms,validity,notes

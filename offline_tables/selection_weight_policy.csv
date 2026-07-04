@@ -1,0 +1,2 @@
+policy_key,valid_from_time,description,sinr_weight,rsrp_weight,phase_stability_weight,qcl_match_weight,los_probability_weight,age_penalty_weight,min_sinr_db,min_rsrp_dbm,max_age_ms,hysteresis_db,min_overlap_samples,filter_method,alpha,kalman_process_noise,kalman_measurement_noise,notes
+policy_v1,2026-07-04,HST TDD default weighted residual Doppler no hard max RSRP or SINR,0.25,0.15,0.25,0.20,0.10,0.05,-5,-115,200,1.5,5,alpha_beta,0.85,,,Tune per vendor log quality

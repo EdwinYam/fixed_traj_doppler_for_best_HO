@@ -1,0 +1,1 @@
+doppler_obs_key,timestamp,carrier_key,rs_context_key,beam_key,cfo_obs_key,common_cfo_key,cell_id,pci,f_ref_hz,raw_cfo_hz,common_cfo_hz,residual_doppler_hz,norm_doppler_ppm,rsrp_dbm,sinr_db,phase_stability_score,qcl_match,los_probability,age_ms,weight,confidence,used_for_track,exclude_reason,notes

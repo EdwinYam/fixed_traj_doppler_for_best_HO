@@ -1,0 +1,18 @@
+table_name,grain,primary_key,source,required,usage
+schema_manifest,one row per offline table,table_name,analysis config,yes,Inventory of generated offline tables
+nr_arfcn_global_raster,one row per 3GPP global raster range,range_id,3GPP TS 38.104,yes,Convert NR-ARFCN to RF reference frequency
+lte_earfcn_band_lookup,one row per LTE band and link direction,band+link,3GPP TS 36.101/36.102,conditional,Convert LTE EARFCN to DL or UL frequency
+china_tdd_band_reference,one row per common China TDD NR or LTE band,rat+band,offline lookup,recommended,Fast band sanity check for HST logs
+carrier_context,one row per active carrier or BWP validity interval,carrier_key,RRC/L1/L3,yes,Anchor all Doppler observations to frequency
+rs_resource_context,one row per RS resource and TCI/QCL validity interval,rs_context_key,RRC/DCI/L1,yes,Represent SSB/CSI-RS/TRS/DMRS/PTRS identity and QCL
+beam_context,one row per raw vendor beam mapping validity interval,beam_key,L1/vendor log,recommended,Map raw beam id to RS and UE panel
+measurement_observation,one row per L1/L3 measurement report,measurement_key,L1/L3,yes,RSRP/SINR/quality time series
+cfo_observation,one row per raw frequency offset estimate,cfo_obs_key,L1/modem log,yes,Raw CFO or frequency offset before separation
+common_cfo_estimate,one row per common CFO estimate interval,common_cfo_key,derived,yes,Oscillator/common offset separation
+doppler_observation,one row per residual beam or RS Doppler observation,doppler_obs_key,derived,yes,Normalized residual Doppler observation
+beam_bias,one row per beam-to-reference bias window,beam_bias_key,derived,recommended,Correct jumps during beam switches
+doppler_track,one row per final filtered track sample,track_key,derived,yes,Continuous final Doppler and speed estimate
+trajectory_context,one row per fixed trajectory segment,trajectory_key,map/GPS/config,recommended,Geometry for speed estimation
+handover_beam_switch,one row per HO or beam switch event,event_key,L3/RRC/L1,recommended,Audit discontinuities
+selection_weight_policy,one row per weighting policy version,policy_key,analysis config,recommended,Document RSRP/SINR/stability weights
+validation_rules,one row per offline validation rule,rule_id,analysis config,yes,Pre-flight checks

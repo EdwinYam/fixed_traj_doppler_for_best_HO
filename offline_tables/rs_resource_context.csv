@@ -1,0 +1,1 @@
+rs_context_key,carrier_key,valid_from_time,valid_to_time,source_file,source_message,rs_type,rs_id,ssb_index,ssbri,cri,csi_rs_resource_id,csi_rs_resource_set_id,trs_resource_id,dmrs_port_set,ptrs_enabled,tci_state_id,qcl_type,qcl_source_rs_type,qcl_source_rs_id,qcl_source_cell,power_control_offset_db,periodicity_ms,offset_slots,symbols,scs_khz,measurement_quantity,confidence,notes

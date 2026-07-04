@@ -1,0 +1,1 @@
+event_key,timestamp,sfn,slot,event_type,source_file,source_message,from_cell_id,to_cell_id,from_pci,to_pci,from_carrier_key,to_carrier_key,from_beam_key,to_beam_key,from_rs_context_key,to_rs_context_key,trigger_reason,rsrp_delta_db,sinr_delta_db,doppler_before_hz,doppler_after_hz,applied_bias_ppm,track_jump_hz,validity,notes
